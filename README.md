@@ -52,10 +52,3 @@ python src/replay.py --final path/to/copies
 ```
 
 Without them, the replay covers 382 of the 391 versions, 146 of the 154 edits and 6 of the 7 triggers. The missing trigger is the amended interface clause of the Arbeitsagentur, which its terms date to 10 November 2026 and which no archived capture shows.
-
-## Notes on the data
-
-- Kleinanzeigen moved from ebay-kleinanzeigen.de to kleinanzeigen.de in 2023. The versions of the old and the new address form one series, joined on 3 May 2023.
-- Two captures of Google's terms (October 2022 and January 2023) are the Czech version. They contain no clause on automated access, as do the English versions before July 2024, so they do not affect the triggers. The robustness check skips them.
-- The terms of the Rheinische Post were added to the replay on 1 December 2026. Their series ends with the capture of October 2026, which contains the same clauses as the copy retrieved on 27 November 2026.
-- The routes in `src/config.py` are example paths of the routes the venture uses, such as a search or a category page.
