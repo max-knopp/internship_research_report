@@ -1,0 +1,10 @@
+doc,url,retrieved,file,sha256
+gnews_robots,https://news.google.com/robots.txt,2026-11-20,gnews_robots.txt,b7233dfe338c30329a8936be1011b16181f7f4ed47d6175954be90abcf842c07
+google_tos,https://policies.google.com/terms,2026-11-20,google_tos.html,866de2579933a3a505cc2218983e35069d9f6dde8b191193ecc440d09213821a
+rp_robots,https://www.rp-online.de/robots.txt,2026-11-20,rp_robots.txt,d4249acfae5b795282e2ade2ca130b5c9f52ba59f1e936ed96838f943855962d
+ka_robots,https://www.kleinanzeigen.de/robots.txt,2026-11-20,ka_robots.txt,e66af438e5b973e1e7a245e8f9fe6d4ba825dc8b5b02e527ece876b61e5f23d0
+ka_terms,https://themen.kleinanzeigen.de/nutzungsbedingungen/,2026-11-20,ka_agb.html,b8ed361bdb78465d82085c5f0bb4c2d2843800cfb855a1358a93518074851ebe
+ba_robots,https://www.arbeitsagentur.de/robots.txt,2026-11-20,ba_www_robots.txt,203c55f3d878f1cfd908bbbc723795655ec0771ccda83081c5fdd932ad8097a3
+ba_terms,https://www.arbeitsagentur.de/nutzungsbedingungen,2026-11-20,ba_nutzungsbedingungen.html,dd6fd091951c24993ffeb99ed39b94c813c90474815ca49f68d7d6b9a7fb5d0f
+insol_robots_neu,https://neu.insolvenzbekanntmachungen.de/robots.txt,2026-11-20,insol_robots.txt,4f8dfe5cad0d7bd5be9656ecb5b616c530ab78b476c3fb24d73acfc076546d93
+insol_faq,https://neu.insolvenzbekanntmachungen.de/ap/faq.jsf,2026-11-20,insol_faq.html,6ddafd8fbd1abab100c9e7490497276cce00b4d5f2b5a2ecf17fc89493587c8a

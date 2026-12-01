@@ -1,0 +1,392 @@
+doc,timestamp,state,raw_change,trigger,clause_if_trigger,wayback_url
+gnews_robots,20210101175109,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210101175109/news.google.com/robots.txt
+gnews_robots,20210201052347,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210201052347/news.google.com/robots.txt
+gnews_robots,20210301003503,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210301003503/news.google.com/robots.txt
+gnews_robots,20210401015033,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210401015033/news.google.com/robots.txt
+gnews_robots,20210501005252,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210501005252/news.google.com/robots.txt
+gnews_robots,20210601015622,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210601015622/news.google.com/robots.txt
+gnews_robots,20210701050932,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210701050932/news.google.com/robots.txt
+gnews_robots,20210801162923,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210801162923/news.google.com/robots.txt
+gnews_robots,20210901083600,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20210901083600/news.google.com/robots.txt
+gnews_robots,20211001022611,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20211001022611/news.google.com/robots.txt
+gnews_robots,20211101040417,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20211101040417/news.google.com/robots.txt
+gnews_robots,20211201070434,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20211201070434/news.google.com/robots.txt
+gnews_robots,20220101164854,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220101164854/news.google.com/robots.txt
+gnews_robots,20220201190106,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220201190106/news.google.com/robots.txt
+gnews_robots,20220301065712,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220301065712/news.google.com/robots.txt
+gnews_robots,20220401000412,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220401000412/news.google.com/robots.txt
+gnews_robots,20220501000008,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220501000008/news.google.com/robots.txt
+gnews_robots,20220601000149,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220601000149/news.google.com/robots.txt
+gnews_robots,20220701000024,route=exclude tdm_notice=False access_notice=False groups=2,raw_change,,,https://web.archive.org/web/20220701000024/news.google.com/robots.txt
+gnews_robots,20220801005631,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220801005631/news.google.com/robots.txt
+gnews_robots,20220901000110,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20220901000110/news.google.com/robots.txt
+gnews_robots,20221001000427,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20221001000427/news.google.com/robots.txt
+gnews_robots,20221101000026,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20221101000026/news.google.com/robots.txt
+gnews_robots,20221201004324,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20221201004324/news.google.com/robots.txt
+gnews_robots,20230101000044,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230101000044/news.google.com/robots.txt
+gnews_robots,20230201002804,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230201002804/news.google.com/robots.txt
+gnews_robots,20230301001304,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230301001304/news.google.com/robots.txt
+gnews_robots,20230401000126,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230401000126/news.google.com/robots.txt
+gnews_robots,20230501000157,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230501000157/news.google.com/robots.txt
+gnews_robots,20230601012146,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230601012146/news.google.com/robots.txt
+gnews_robots,20230701000226,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230701000226/news.google.com/robots.txt
+gnews_robots,20230801083619,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20230801083619/news.google.com/robots.txt
+gnews_robots,20230901003740,route=exclude tdm_notice=False access_notice=False groups=2,raw_change,,,https://web.archive.org/web/20230901003740/news.google.com/robots.txt
+gnews_robots,20231001001311,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20231001001311/news.google.com/robots.txt
+gnews_robots,20231101003327,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20231101003327/news.google.com/robots.txt
+gnews_robots,20231201010344,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20231201010344/news.google.com/robots.txt
+gnews_robots,20240101015550,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240101015550/news.google.com/robots.txt
+gnews_robots,20240201015410,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240201015410/news.google.com/robots.txt
+gnews_robots,20240301000019,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240301000019/news.google.com/robots.txt
+gnews_robots,20240401011904,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240401011904/news.google.com/robots.txt
+gnews_robots,20240501013755,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240501013755/news.google.com/robots.txt
+gnews_robots,20240601002549,route=exclude tdm_notice=False access_notice=False groups=2,raw_change,,,https://web.archive.org/web/20240601002549/news.google.com/robots.txt
+gnews_robots,20240701001217,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240701001217/news.google.com/robots.txt
+gnews_robots,20240801014546,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240801014546/news.google.com/robots.txt
+gnews_robots,20240901002742,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20240901002742/news.google.com/robots.txt
+gnews_robots,20241001015000,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20241001015000/news.google.com/robots.txt
+gnews_robots,20241101030155,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20241101030155/news.google.com/robots.txt
+gnews_robots,20241201053714,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20241201053714/news.google.com/robots.txt
+gnews_robots,20250101002342,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250101002342/news.google.com/robots.txt
+gnews_robots,20250201015819,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250201015819/news.google.com/robots.txt
+gnews_robots,20250303183213,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250303183213/news.google.com/robots.txt
+gnews_robots,20250403063136,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250403063136/news.google.com/robots.txt
+gnews_robots,20250501210933,route=exclude tdm_notice=False access_notice=False groups=2,raw_change,,,https://web.archive.org/web/20250501210933/news.google.com/robots.txt
+gnews_robots,20250601074250,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250601074250/news.google.com/robots.txt
+gnews_robots,20250701020129,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250701020129/news.google.com/robots.txt
+gnews_robots,20250801115659,route=exclude tdm_notice=False access_notice=False groups=2,,,,https://web.archive.org/web/20250801115659/news.google.com/robots.txt
+gnews_robots,20250903202623,route=exclude tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20250903202623/news.google.com/robots.txt
+gnews_robots,20251002012617,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20251002012617/news.google.com/robots.txt
+gnews_robots,20251102202414,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20251102202414/news.google.com/robots.txt
+gnews_robots,20251201174513,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20251201174513/news.google.com/robots.txt
+gnews_robots,20260106022625,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260106022625/news.google.com/robots.txt
+gnews_robots,20260205131743,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260205131743/news.google.com/robots.txt
+gnews_robots,20260303203837,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260303203837/news.google.com/robots.txt
+gnews_robots,20260401034817,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260401034817/news.google.com/robots.txt
+gnews_robots,20260502044749,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260502044749/news.google.com/robots.txt
+gnews_robots,20261008014546,route=exclude tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20261008014546/news.google.com/robots.txt
+gnews_robots,20261120000000,route=exclude tdm_notice=False access_notice=False groups=3,,,,corpus 20 Nov 2026
+google_tos,20210101001518,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210101001518/policies.google.com/terms
+google_tos,20210401002404,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210401002404/policies.google.com/terms
+google_tos,20210701000947,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210701000947/policies.google.com/terms
+google_tos,20211001010321,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20211001010321/policies.google.com/terms
+google_tos,20220101001236,clause_found=False clause_sig=d41d8cd9 chars=26687,raw_change,,,https://web.archive.org/web/20220101001236/policies.google.com/terms
+google_tos,20220401000121,clause_found=False clause_sig=d41d8cd9 chars=26155,raw_change,,,https://web.archive.org/web/20220401000121/policies.google.com/terms
+google_tos,20220701002137,clause_found=False clause_sig=d41d8cd9 chars=26155,,,,https://web.archive.org/web/20220701002137/policies.google.com/terms
+google_tos,20221001000532,clause_found=False clause_sig=d41d8cd9 chars=27414,raw_change,,,https://web.archive.org/web/20221001000532/policies.google.com/terms
+google_tos,20230101003631,clause_found=False clause_sig=d41d8cd9 chars=27414,,,,https://web.archive.org/web/20230101003631/policies.google.com/terms
+google_tos,20230401000407,clause_found=False clause_sig=d41d8cd9 chars=27107,raw_change,,,https://web.archive.org/web/20230401000407/policies.google.com/terms
+google_tos,20230701004051,clause_found=False clause_sig=d41d8cd9 chars=26155,raw_change,,,https://web.archive.org/web/20230701004051/policies.google.com/terms
+google_tos,20231001001204,clause_found=False clause_sig=d41d8cd9 chars=26175,raw_change,,,https://web.archive.org/web/20231001001204/policies.google.com/terms
+google_tos,20240101000806,clause_found=False clause_sig=d41d8cd9 chars=26191,raw_change,,,https://web.archive.org/web/20240101000806/policies.google.com/terms
+google_tos,20240401003805,clause_found=False clause_sig=d41d8cd9 chars=26191,,,,https://web.archive.org/web/20240401003805/policies.google.com/terms
+google_tos,20240701002139,clause_found=True clause_sig=c743357f chars=28460,raw_change,TRIGGER,tary information except as allowed by applicable law using automated means to access content from any of our services in violation of the machine readable instructions on our web pages for example robots txt files that disallow crawling training or other activities using ai generated content from our services to develop machine learning models or related ai technology hiding or misrepresenting who you are in order to violate these terms providing services that encourage others to violate these terms permission to use your content some of our services are designed to let you upload submit store,https://web.archive.org/web/20240701002139/policies.google.com/terms
+google_tos,20241001002058,clause_found=True clause_sig=c743357f chars=28486,raw_change,,,https://web.archive.org/web/20241001002058/policies.google.com/terms
+google_tos,20250101002850,clause_found=True clause_sig=c743357f chars=28486,,,,https://web.archive.org/web/20250101002850/policies.google.com/terms
+google_tos,20250401002653,clause_found=True clause_sig=c743357f chars=28585,raw_change,,,https://web.archive.org/web/20250401002653/policies.google.com/terms
+google_tos,20250701012955,clause_found=True clause_sig=c743357f chars=35676,raw_change,,,https://web.archive.org/web/20250701012955/policies.google.com/terms
+google_tos,20251001000714,clause_found=True clause_sig=c743357f chars=35708,raw_change,,,https://web.archive.org/web/20251001000714/policies.google.com/terms
+google_tos,20260101001958,clause_found=True clause_sig=c743357f chars=29023,raw_change,,,https://web.archive.org/web/20260101001958/policies.google.com/terms
+google_tos,20260401000041,clause_found=True clause_sig=c743357f chars=29023,,,,https://web.archive.org/web/20260401000041/policies.google.com/terms
+google_tos,20260701005255,clause_found=True clause_sig=c743357f chars=28835,raw_change,,,https://web.archive.org/web/20260701005255/policies.google.com/terms
+google_tos,20261001013015,clause_found=True clause_sig=c743357f chars=29494,raw_change,,,https://web.archive.org/web/20261001013015/policies.google.com/terms
+google_tos,20261120000000,clause_found=True clause_sig=c743357f chars=35748,raw_change,,,corpus 20 Nov 2026
+rp_robots,20210101124356,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210101124356/www.rp-online.de/robots.txt
+rp_robots,20210201095849,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210201095849/www.rp-online.de/robots.txt
+rp_robots,20210301073903,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210301073903/www.rp-online.de/robots.txt
+rp_robots,20210401070843,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210401070843/www.rp-online.de/robots.txt
+rp_robots,20210501004312,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210501004312/www.rp-online.de/robots.txt
+rp_robots,20210601141540,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210601141540/www.rp-online.de/robots.txt
+rp_robots,20210701020220,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210701020220/www.rp-online.de/robots.txt
+rp_robots,20210802125656,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210802125656/www.rp-online.de/robots.txt
+rp_robots,20210901011156,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210901011156/www.rp-online.de/robots.txt
+rp_robots,20211002204001,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20211002204001/www.rp-online.de/robots.txt
+rp_robots,20211101135829,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20211101135829/www.rp-online.de/robots.txt
+rp_robots,20211201002849,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20211201002849/www.rp-online.de/robots.txt
+rp_robots,20220104035942,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220104035942/www.rp-online.de/robots.txt
+rp_robots,20220201125056,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220201125056/www.rp-online.de/robots.txt
+rp_robots,20220305002928,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220305002928/www.rp-online.de/robots.txt
+rp_robots,20220401003839,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220401003839/www.rp-online.de/robots.txt
+rp_robots,20220501000449,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220501000449/www.rp-online.de/robots.txt
+rp_robots,20220601020253,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220601020253/www.rp-online.de/robots.txt
+rp_robots,20220701000344,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220701000344/www.rp-online.de/robots.txt
+rp_robots,20220801010313,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220801010313/www.rp-online.de/robots.txt
+rp_robots,20220901012832,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220901012832/www.rp-online.de/robots.txt
+rp_robots,20221001024354,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20221001024354/www.rp-online.de/robots.txt
+rp_robots,20221101002731,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20221101002731/www.rp-online.de/robots.txt
+rp_robots,20221201013710,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20221201013710/www.rp-online.de/robots.txt
+rp_robots,20230101044611,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230101044611/www.rp-online.de/robots.txt
+rp_robots,20230201010410,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230201010410/www.rp-online.de/robots.txt
+rp_robots,20230301064022,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230301064022/www.rp-online.de/robots.txt
+rp_robots,20230401000228,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230401000228/www.rp-online.de/robots.txt
+rp_robots,20230501043016,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230501043016/www.rp-online.de/robots.txt
+rp_robots,20230601001053,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230601001053/www.rp-online.de/robots.txt
+rp_robots,20230701053532,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230701053532/www.rp-online.de/robots.txt
+rp_robots,20230801120228,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230801120228/www.rp-online.de/robots.txt
+rp_robots,20230901025822,route=allow tdm_notice=False access_notice=False groups=2,raw_change,,,https://web.archive.org/web/20230901025822/www.rp-online.de/robots.txt
+rp_robots,20231001073714,route=allow tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20231001073714/www.rp-online.de/robots.txt
+rp_robots,20231101073053,route=allow tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20231101073053/www.rp-online.de/robots.txt
+rp_robots,20231201050605,route=allow tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20231201050605/www.rp-online.de/robots.txt
+rp_robots,20240101012423,route=allow tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240101012423/www.rp-online.de/robots.txt
+rp_robots,20240201021812,route=allow tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240201021812/www.rp-online.de/robots.txt
+rp_robots,20240301061154,route=allow tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240301061154/www.rp-online.de/robots.txt
+rp_robots,20240401000945,route=allow tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240401000945/www.rp-online.de/robots.txt
+rp_robots,20240501091345,route=allow tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240501091345/www.rp-online.de/robots.txt
+rp_robots,20240601011837,route=allow tdm_notice=False access_notice=False groups=5,raw_change,,,https://web.archive.org/web/20240601011837/www.rp-online.de/robots.txt
+rp_robots,20240701015228,route=allow tdm_notice=False access_notice=False groups=5,,,,https://web.archive.org/web/20240701015228/www.rp-online.de/robots.txt
+rp_robots,20240801014630,route=allow tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20240801014630/www.rp-online.de/robots.txt
+rp_robots,20240901012239,route=allow tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20240901012239/www.rp-online.de/robots.txt
+rp_robots,20241001015125,route=allow tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20241001015125/www.rp-online.de/robots.txt
+rp_robots,20241101121239,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20241101121239/www.rp-online.de/robots.txt
+rp_robots,20241201152636,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20241201152636/www.rp-online.de/robots.txt
+rp_robots,20250101034719,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20250101034719/www.rp-online.de/robots.txt
+rp_robots,20250201092217,route=allow tdm_notice=False access_notice=False groups=32,raw_change,,,https://web.archive.org/web/20250201092217/www.rp-online.de/robots.txt
+rp_robots,20250302201816,route=allow tdm_notice=False access_notice=False groups=32,,,,https://web.archive.org/web/20250302201816/www.rp-online.de/robots.txt
+rp_robots,20250401182905,route=allow tdm_notice=False access_notice=False groups=32,,,,https://web.archive.org/web/20250401182905/www.rp-online.de/robots.txt
+rp_robots,20250501004445,route=allow tdm_notice=False access_notice=False groups=32,raw_change,,,https://web.archive.org/web/20250501004445/www.rp-online.de/robots.txt
+rp_robots,20250601020119,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20250601020119/www.rp-online.de/robots.txt
+rp_robots,20250701015206,route=allow tdm_notice=False access_notice=False groups=31,,,,https://web.archive.org/web/20250701015206/www.rp-online.de/robots.txt
+rp_robots,20250801005838,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20250801005838/www.rp-online.de/robots.txt
+rp_robots,20250901185014,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20250901185014/www.rp-online.de/robots.txt
+rp_robots,20251002060609,route=allow tdm_notice=False access_notice=False groups=31,,,,https://web.archive.org/web/20251002060609/www.rp-online.de/robots.txt
+rp_robots,20251101201116,route=allow tdm_notice=False access_notice=False groups=31,raw_change,,,https://web.archive.org/web/20251101201116/www.rp-online.de/robots.txt
+rp_robots,20251210205330,route=allow tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20251210205330/www.rp-online.de/robots.txt
+rp_robots,20260101010058,route=allow tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260101010058/www.rp-online.de/robots.txt
+rp_robots,20260201000632,route=allow tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260201000632/www.rp-online.de/robots.txt
+rp_robots,20260301003336,route=allow tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260301003336/www.rp-online.de/robots.txt
+rp_robots,20260401000245,route=allow tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20260401000245/www.rp-online.de/robots.txt
+rp_robots,20260501001338,route=allow tdm_notice=True access_notice=True groups=3,raw_change,TRIGGER,,https://web.archive.org/web/20260501001338/www.rp-online.de/robots.txt
+rp_robots,20261120000000,route=allow tdm_notice=True access_notice=True groups=3,raw_change,,,corpus 20 Nov 2026
+rp_terms,20210415092307,clause_found=True clause_sig=cc57a186 chars=15511,,,,https://web.archive.org/web/20210415092307/rp-online.de/info/agb/mitglied/
+rp_terms,20210705043052,clause_found=True clause_sig=cc57a186 chars=15471,raw_change,,,https://web.archive.org/web/20210705043052/rp-online.de/info/agb/mitglied/
+rp_terms,20211005225219,clause_found=True clause_sig=cc57a186 chars=15483,raw_change,,,https://web.archive.org/web/20211005225219/rp-online.de/info/agb/mitglied/
+rp_terms,20220119180833,clause_found=True clause_sig=cc57a186 chars=15820,raw_change,,,https://web.archive.org/web/20220119180833/rp-online.de/info/agb/mitglied/
+rp_terms,20220402004903,clause_found=True clause_sig=cc57a186 chars=15745,raw_change,,,https://web.archive.org/web/20220402004903/rp-online.de/info/agb/mitglied/
+rp_terms,20221002115858,clause_found=True clause_sig=cc57a186 chars=15805,raw_change,,,https://web.archive.org/web/20221002115858/rp-online.de/info/agb/mitglied/
+rp_terms,20230102124947,clause_found=True clause_sig=cc57a186 chars=15227,raw_change,,,https://web.archive.org/web/20230102124947/rp-online.de/info/agb/mitglied/
+rp_terms,20230704203852,clause_found=True clause_sig=cc57a186 chars=17996,raw_change,,,https://web.archive.org/web/20230704203852/rp-online.de/info/agb/mitglied/
+rp_terms,20240414163207,clause_found=True clause_sig=5ac19f20 chars=18401,raw_change,TRIGGER,3 rechte an den inhalten die inhalte von rp online de dürfen nur für eigene persönliche zwecke verwendet werden | ferner ist das kopieren verwerten vertreiben veröffentlichen sowie eine sonstige nutzung der inhalte von rp online de für eigene oder fremde gewerbliche zwecke untersagt,https://web.archive.org/web/20240414163207/rp-online.de/info/agb/mitglied/
+rp_terms,20240722000947,clause_found=True clause_sig=1e89bdb8 chars=20978,raw_change,TRIGGER,44b urhg behält sich rp online de ausdrücklich vor | crawler spider text data mining die indexierung dieser für eine suche oder die automatisierte analyse auswertung oder aufbereitung in sonstiger weise sowie die nutzung für rss feeds | und data mining im sinne von art | vorbehalt der rechte für text und data mining sowie für künstliche intelligenz jegliche nutzung ihrer inhalte für text und data mining im sinne von art,https://web.archive.org/web/20240722000947/rp-online.de/info/agb/mitglied/
+rp_terms,20241005004017,clause_found=True clause_sig=1e89bdb8 chars=20942,raw_change,,,https://web.archive.org/web/20241005004017/rp-online.de/info/agb/mitglied/
+rp_terms,20250114140810,clause_found=True clause_sig=1e89bdb8 chars=21009,raw_change,,,https://web.archive.org/web/20250114140810/rp-online.de/info/agb/mitglied/
+rp_terms,20250416112923,clause_found=True clause_sig=1e89bdb8 chars=20481,raw_change,,,https://web.archive.org/web/20250416112923/rp-online.de/info/agb/mitglied/
+rp_terms,20250723203632,clause_found=True clause_sig=1e89bdb8 chars=20266,raw_change,,,https://web.archive.org/web/20250723203632/rp-online.de/info/agb/mitglied/
+rp_terms,20251001204644,clause_found=True clause_sig=1e89bdb8 chars=20088,raw_change,,,https://web.archive.org/web/20251001204644/rp-online.de/info/agb/mitglied/
+rp_terms,20260102002704,clause_found=True clause_sig=1e89bdb8 chars=20075,raw_change,,,https://web.archive.org/web/20260102002704/rp-online.de/info/agb/mitglied/
+rp_terms,20260401120333,clause_found=True clause_sig=1e89bdb8 chars=20087,raw_change,,,https://web.archive.org/web/20260401120333/rp-online.de/info/agb/mitglied/
+rp_terms,20260717105705,clause_found=True clause_sig=1e89bdb8 chars=20483,raw_change,,,https://web.archive.org/web/20260717105705/rp-online.de/info/agb/mitglied/
+rp_terms,20261001091842,clause_found=True clause_sig=1e89bdb8 chars=20487,raw_change,,,https://web.archive.org/web/20261001091842/rp-online.de/info/agb/mitglied/
+ka_robots,20210130170825,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210130170825/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20210305094510,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210305094510/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20210402113425,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210402113425/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20210503124253,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210503124253/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20210824034746,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210824034746/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20210901125023,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210901125023/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20211009065615,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20211009065615/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20211201221446,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20211201221446/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220116232550,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220116232550/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220308103647,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220308103647/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220401015853,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220401015853/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220501010218,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220501010218/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220601021528,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220601021528/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220701000025,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220701000025/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220801051246,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220801051246/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20220901021107,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20220901021107/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20221001035228,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20221001035228/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20221101025136,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20221101025136/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20221201003059,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20221201003059/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230101040534,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230101040534/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230201055028,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230201055028/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230305083709,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20230305083709/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230401034825,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20230401034825/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230501043313,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230501043313/www.ebay-kleinanzeigen.de/robots.txt
+ka_robots,20230503052545,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20230503052545/www.kleinanzeigen.de/robots.txt
+ka_robots,20230601052456,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20230601052456/www.kleinanzeigen.de/robots.txt
+ka_robots,20230701072845,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230701072845/www.kleinanzeigen.de/robots.txt
+ka_robots,20230801173853,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230801173853/www.kleinanzeigen.de/robots.txt
+ka_robots,20230901010818,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20230901010818/www.kleinanzeigen.de/robots.txt
+ka_robots,20231001185633,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20231001185633/www.kleinanzeigen.de/robots.txt
+ka_robots,20231101151703,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20231101151703/www.kleinanzeigen.de/robots.txt
+ka_robots,20231201224946,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20231201224946/www.kleinanzeigen.de/robots.txt
+ka_robots,20240101010736,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240101010736/www.kleinanzeigen.de/robots.txt
+ka_robots,20240201054206,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240201054206/www.kleinanzeigen.de/robots.txt
+ka_robots,20240301152654,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240301152654/www.kleinanzeigen.de/robots.txt
+ka_robots,20240401113613,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240401113613/www.kleinanzeigen.de/robots.txt
+ka_robots,20240501082709,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20240501082709/www.kleinanzeigen.de/robots.txt
+ka_robots,20240601010151,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240601010151/www.kleinanzeigen.de/robots.txt
+ka_robots,20240702040514,route=allow/exclude tdm_notice=False access_notice=False groups=4,raw_change,,,https://web.archive.org/web/20240702040514/www.kleinanzeigen.de/robots.txt
+ka_robots,20240801001316,route=allow/exclude tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20240801001316/www.kleinanzeigen.de/robots.txt
+ka_robots,20240910083644,route=allow/exclude tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20240910083644/www.kleinanzeigen.de/robots.txt
+ka_robots,20241001184416,route=allow/exclude tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20241001184416/www.kleinanzeigen.de/robots.txt
+ka_robots,20241101110024,route=allow/exclude tdm_notice=False access_notice=False groups=7,,,,https://web.archive.org/web/20241101110024/www.kleinanzeigen.de/robots.txt
+ka_robots,20241204072323,route=allow/exclude tdm_notice=False access_notice=False groups=7,,,,https://web.archive.org/web/20241204072323/www.kleinanzeigen.de/robots.txt
+ka_robots,20250102070358,route=allow/exclude tdm_notice=False access_notice=False groups=7,,,,https://web.archive.org/web/20250102070358/www.kleinanzeigen.de/robots.txt
+ka_robots,20250204112534,route=allow/exclude tdm_notice=False access_notice=False groups=7,,,,https://web.archive.org/web/20250204112534/www.kleinanzeigen.de/robots.txt
+ka_robots,20250401024613,route=allow/exclude tdm_notice=False access_notice=False groups=7,,,,https://web.archive.org/web/20250401024613/www.kleinanzeigen.de/robots.txt
+ka_robots,20250501035550,route=allow/exclude tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20250501035550/www.kleinanzeigen.de/robots.txt
+ka_robots,20250601055236,route=allow/exclude tdm_notice=False access_notice=False groups=7,raw_change,,,https://web.archive.org/web/20250601055236/www.kleinanzeigen.de/robots.txt
+ka_robots,20250701023406,route=allow/exclude tdm_notice=False access_notice=False groups=8,raw_change,,,https://web.archive.org/web/20250701023406/www.kleinanzeigen.de/robots.txt
+ka_robots,20250801022033,route=allow/exclude tdm_notice=False access_notice=False groups=8,,,,https://web.archive.org/web/20250801022033/www.kleinanzeigen.de/robots.txt
+ka_robots,20250901060635,route=allow/exclude tdm_notice=False access_notice=False groups=8,raw_change,,,https://web.archive.org/web/20250901060635/www.kleinanzeigen.de/robots.txt
+ka_robots,20251001042732,route=allow/exclude tdm_notice=False access_notice=False groups=8,,,,https://web.archive.org/web/20251001042732/www.kleinanzeigen.de/robots.txt
+ka_robots,20251101032243,route=allow/exclude tdm_notice=False access_notice=False groups=9,raw_change,,,https://web.archive.org/web/20251101032243/www.kleinanzeigen.de/robots.txt
+ka_robots,20251201022624,route=allow/exclude tdm_notice=False access_notice=False groups=9,,,,https://web.archive.org/web/20251201022624/www.kleinanzeigen.de/robots.txt
+ka_robots,20260101023511,route=allow/exclude tdm_notice=False access_notice=False groups=9,raw_change,,,https://web.archive.org/web/20260101023511/www.kleinanzeigen.de/robots.txt
+ka_robots,20260201091759,route=allow/exclude tdm_notice=False access_notice=False groups=9,,,,https://web.archive.org/web/20260201091759/www.kleinanzeigen.de/robots.txt
+ka_robots,20260301034612,route=allow/exclude tdm_notice=False access_notice=False groups=9,,,,https://web.archive.org/web/20260301034612/www.kleinanzeigen.de/robots.txt
+ka_robots,20260401045009,route=allow/exclude tdm_notice=False access_notice=False groups=10,raw_change,,,https://web.archive.org/web/20260401045009/www.kleinanzeigen.de/robots.txt
+ka_robots,20260501060039,route=allow/exclude tdm_notice=False access_notice=False groups=10,,,,https://web.archive.org/web/20260501060039/www.kleinanzeigen.de/robots.txt
+ka_robots,20260816135624,route=allow/exclude tdm_notice=False access_notice=False groups=10,raw_change,,,https://web.archive.org/web/20260816135624/www.kleinanzeigen.de/robots.txt
+ka_robots,20261120000000,route=allow/exclude tdm_notice=False access_notice=False groups=10,raw_change,,,corpus 20 Nov 2026
+ka_terms,20210106104226,clause_found=True clause_sig=6d6811e3 chars=39081,,,,https://web.archive.org/web/20210106104226/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20210411220859,clause_found=True clause_sig=6d6811e3 chars=39073,raw_change,,,https://web.archive.org/web/20210411220859/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20210701190457,clause_found=True clause_sig=6d6811e3 chars=39030,raw_change,,,https://web.archive.org/web/20210701190457/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20211005225841,clause_found=True clause_sig=6d6811e3 chars=38984,raw_change,,,https://web.archive.org/web/20211005225841/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220102084341,clause_found=True clause_sig=6d6811e3 chars=38950,raw_change,,,https://web.archive.org/web/20220102084341/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220409172637,clause_found=True clause_sig=6d6811e3 chars=39178,raw_change,,,https://web.archive.org/web/20220409172637/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220703101031,clause_found=True clause_sig=6d6811e3 chars=39251,raw_change,,,https://web.archive.org/web/20220703101031/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20221010084958,clause_found=True clause_sig=6d6811e3 chars=39304,raw_change,,,https://web.archive.org/web/20221010084958/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230102163848,clause_found=True clause_sig=6d6811e3 chars=39237,raw_change,,,https://web.archive.org/web/20230102163848/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230401011159,clause_found=True clause_sig=6d6811e3 chars=39284,raw_change,,,https://web.archive.org/web/20230401011159/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230701144017,clause_found=True clause_sig=7f414e04 chars=38358,raw_change,TRIGGER,ohne die ausdrückliche schriftliche zustimmung von kleinanzeigen crawler spider scraper oder andere automatisierte mechanismen zu nutzen um auf die kleinanzeigen dienste zuzugreifen und inhalte zu sammeln informationen insbesondere e mail adressen oder rufnummern über andere nutzer ohne die vorherige einwilligung der nutzer zu sammeln bzw,https://web.archive.org/web/20230701144017/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20231004172524,clause_found=True clause_sig=7f414e04 chars=38299,raw_change,,,https://web.archive.org/web/20231004172524/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240105100934,clause_found=True clause_sig=7f414e04 chars=38289,raw_change,,,https://web.archive.org/web/20240105100934/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240403141242,clause_found=True clause_sig=7f414e04 chars=56051,raw_change,,,https://web.archive.org/web/20240403141242/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240704041025,clause_found=True clause_sig=7f414e04 chars=56078,raw_change,,,https://web.archive.org/web/20240704041025/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20241004230310,clause_found=True clause_sig=7f414e04 chars=56112,raw_change,,,https://web.archive.org/web/20241004230310/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250108150651,clause_found=True clause_sig=7f414e04 chars=56097,raw_change,,,https://web.archive.org/web/20250108150651/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250401094321,clause_found=True clause_sig=7f414e04 chars=56088,raw_change,,,https://web.archive.org/web/20250401094321/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250703095949,clause_found=True clause_sig=7f414e04 chars=56137,raw_change,,,https://web.archive.org/web/20250703095949/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20251001065311,clause_found=True clause_sig=7f414e04 chars=56131,raw_change,,,https://web.archive.org/web/20251001065311/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260101200304,clause_found=True clause_sig=7f414e04 chars=56200,raw_change,,,https://web.archive.org/web/20260101200304/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260403071725,clause_found=True clause_sig=7f414e04 chars=56216,raw_change,,,https://web.archive.org/web/20260403071725/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260701112355,clause_found=True clause_sig=7f414e04 chars=54563,raw_change,,,https://web.archive.org/web/20260701112355/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20261003184253,clause_found=True clause_sig=7f414e04 chars=54563,,,,https://web.archive.org/web/20261003184253/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20261120000000,clause_found=True clause_sig=7f414e04 chars=54564,raw_change,,,corpus 20 Nov 2026
+ba_robots,20210131221525,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210131221525/www.arbeitsagentur.de/robots.txt
+ba_robots,20210215134730,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210215134730/www.arbeitsagentur.de/robots.txt
+ba_robots,20210306041706,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210306041706/www.arbeitsagentur.de/robots.txt
+ba_robots,20210401025542,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210401025542/www.arbeitsagentur.de/robots.txt
+ba_robots,20210508233018,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210508233018/www.arbeitsagentur.de/robots.txt
+ba_robots,20210614065837,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210614065837/www.arbeitsagentur.de/robots.txt
+ba_robots,20210708065821,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210708065821/www.arbeitsagentur.de/robots.txt
+ba_robots,20210817051325,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210817051325/www.arbeitsagentur.de/robots.txt
+ba_robots,20210901135024,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210901135024/www.arbeitsagentur.de/robots.txt
+ba_robots,20211005141349,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211005141349/www.arbeitsagentur.de/robots.txt
+ba_robots,20211104230241,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211104230241/www.arbeitsagentur.de/robots.txt
+ba_robots,20211220102751,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211220102751/www.arbeitsagentur.de/robots.txt
+ba_robots,20220111085105,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220111085105/www.arbeitsagentur.de/robots.txt
+ba_robots,20220205144715,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220205144715/www.arbeitsagentur.de/robots.txt
+ba_robots,20220302074525,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220302074525/www.arbeitsagentur.de/robots.txt
+ba_robots,20220401062523,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220401062523/www.arbeitsagentur.de/robots.txt
+ba_robots,20220501003655,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220501003655/www.arbeitsagentur.de/robots.txt
+ba_robots,20220601052637,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220601052637/www.arbeitsagentur.de/robots.txt
+ba_robots,20220701002939,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220701002939/www.arbeitsagentur.de/robots.txt
+ba_robots,20220801042841,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220801042841/www.arbeitsagentur.de/robots.txt
+ba_robots,20220901084741,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220901084741/www.arbeitsagentur.de/robots.txt
+ba_robots,20221001015419,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221001015419/www.arbeitsagentur.de/robots.txt
+ba_robots,20221101084017,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221101084017/www.arbeitsagentur.de/robots.txt
+ba_robots,20221201015818,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221201015818/www.arbeitsagentur.de/robots.txt
+ba_robots,20230101035705,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230101035705/www.arbeitsagentur.de/robots.txt
+ba_robots,20230201130813,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230201130813/www.arbeitsagentur.de/robots.txt
+ba_robots,20230301054416,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20230301054416/www.arbeitsagentur.de/robots.txt
+ba_robots,20230401011106,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230401011106/www.arbeitsagentur.de/robots.txt
+ba_robots,20230501080422,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230501080422/www.arbeitsagentur.de/robots.txt
+ba_robots,20230601023229,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230601023229/www.arbeitsagentur.de/robots.txt
+ba_robots,20230701062303,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230701062303/www.arbeitsagentur.de/robots.txt
+ba_robots,20230801062517,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230801062517/www.arbeitsagentur.de/robots.txt
+ba_robots,20230901143937,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230901143937/www.arbeitsagentur.de/robots.txt
+ba_robots,20231001230519,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20231001230519/www.arbeitsagentur.de/robots.txt
+ba_robots,20231101153855,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20231101153855/www.arbeitsagentur.de/robots.txt
+ba_robots,20231201025611,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20231201025611/www.arbeitsagentur.de/robots.txt
+ba_robots,20240101033407,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240101033407/www.arbeitsagentur.de/robots.txt
+ba_robots,20240201004924,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240201004924/www.arbeitsagentur.de/robots.txt
+ba_robots,20240301060452,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240301060452/www.arbeitsagentur.de/robots.txt
+ba_robots,20240401033027,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240401033027/www.arbeitsagentur.de/robots.txt
+ba_robots,20240501085356,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240501085356/www.arbeitsagentur.de/robots.txt
+ba_robots,20240601000410,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240601000410/www.arbeitsagentur.de/robots.txt
+ba_robots,20240702064600,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240702064600/www.arbeitsagentur.de/robots.txt
+ba_robots,20240801025159,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240801025159/www.arbeitsagentur.de/robots.txt
+ba_robots,20240906152116,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240906152116/www.arbeitsagentur.de/robots.txt
+ba_robots,20241001015146,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20241001015146/www.arbeitsagentur.de/robots.txt
+ba_robots,20241101061247,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20241101061247/www.arbeitsagentur.de/robots.txt
+ba_robots,20241202053059,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20241202053059/www.arbeitsagentur.de/robots.txt
+ba_robots,20250101150547,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250101150547/www.arbeitsagentur.de/robots.txt
+ba_robots,20250206021836,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250206021836/www.arbeitsagentur.de/robots.txt
+ba_robots,20250312153058,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250312153058/www.arbeitsagentur.de/robots.txt
+ba_robots,20250401005136,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250401005136/www.arbeitsagentur.de/robots.txt
+ba_robots,20250501003716,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20250501003716/www.arbeitsagentur.de/robots.txt
+ba_robots,20250601081640,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250601081640/www.arbeitsagentur.de/robots.txt
+ba_robots,20250701002800,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250701002800/www.arbeitsagentur.de/robots.txt
+ba_robots,20250801033351,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250801033351/www.arbeitsagentur.de/robots.txt
+ba_robots,20250902032653,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20250902032653/www.arbeitsagentur.de/robots.txt
+ba_robots,20251001052425,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20251001052425/www.arbeitsagentur.de/robots.txt
+ba_robots,20251101060401,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20251101060401/www.arbeitsagentur.de/robots.txt
+ba_robots,20251229014036,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20251229014036/www.arbeitsagentur.de/robots.txt
+ba_robots,20260101033536,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260101033536/www.arbeitsagentur.de/robots.txt
+ba_robots,20260201030907,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260201030907/www.arbeitsagentur.de/robots.txt
+ba_robots,20260301043214,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260301043214/www.arbeitsagentur.de/robots.txt
+ba_robots,20260401003609,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260401003609/www.arbeitsagentur.de/robots.txt
+ba_robots,20260501042444,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260501042444/www.arbeitsagentur.de/robots.txt
+ba_robots,20260928153238,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260928153238/www.arbeitsagentur.de/robots.txt
+ba_robots,20261120000000,route=allow tdm_notice=False access_notice=False groups=1,,,,corpus 20 Nov 2026
+ba_terms,20240525231331,clause_found=True clause_sig=9b6fc47c chars=23637,,,,https://web.archive.org/web/20240525231331/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20240715131805,clause_found=True clause_sig=9b6fc47c chars=23637,,,,https://web.archive.org/web/20240715131805/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20240916050045,clause_found=True clause_sig=9b6fc47c chars=23275,raw_change,,,https://web.archive.org/web/20240916050045/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250207035954,clause_found=True clause_sig=9b6fc47c chars=23420,raw_change,,,https://web.archive.org/web/20250207035954/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250508185857,clause_found=True clause_sig=9b6fc47c chars=24424,raw_change,,,https://web.archive.org/web/20250508185857/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250608211844,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250608211844/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250824184752,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250824184752/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250906031151,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250906031151/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20251212150531,clause_found=True clause_sig=9b6fc47c chars=24117,raw_change,,,https://web.archive.org/web/20251212150531/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260107171335,clause_found=True clause_sig=9b6fc47c chars=24117,raw_change,,,https://web.archive.org/web/20260107171335/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260414021453,clause_found=True clause_sig=9b6fc47c chars=24077,raw_change,,,https://web.archive.org/web/20260414021453/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260610092820,clause_found=True clause_sig=9b6fc47c chars=24077,,,,https://web.archive.org/web/20260610092820/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260716222616,clause_found=True clause_sig=9b6fc47c chars=24313,raw_change,,,https://web.archive.org/web/20260716222616/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260928153619,clause_found=True clause_sig=9b6fc47c chars=24313,raw_change,,,https://web.archive.org/web/20260928153619/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20261120000000,clause_found=True clause_sig=c3d65e22 chars=24737,raw_change,TRIGGER,es ist insbesondere nicht zulässig robots webspider oder ähnliche technologien einzusetzen unautorisiert kommunikations bzw,corpus 20 Nov 2026
+insol_robots_www,20210305045213,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210305045213/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20210705094845,route=exclude tdm_notice=False access_notice=False groups=1,raw_change,TRIGGER,,https://web.archive.org/web/20210705094845/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20211011195333,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211011195333/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20211207175052,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211207175052/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220121215440,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220121215440/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220315153136,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220315153136/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220407100837,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220407100837/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220509031918,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220509031918/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220604215756,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220604215756/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220709180925,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220709180925/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20220921191414,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220921191414/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_www,20221006052604,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221006052604/www.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20210803144804,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210803144804/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20211001160549,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211001160549/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20220519082508,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220519082508/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20220601075836,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220601075836/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20220718044434,route=exclude tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220718044434/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20220812153814,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20220812153814/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20220902083818,route=exclude tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20220902083818/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20221004124457,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221004124457/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20221121121150,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20221121121150/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20221208113323,route=exclude tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20221208113323/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20230127111737,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230127111737/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20230315150619,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230315150619/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20230507061336,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230507061336/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20230606211346,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230606211346/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20230701062206,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20230701062206/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20231012200345,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20231012200345/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20231113075931,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20231113075931/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20240106152454,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240106152454/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20240218004447,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240218004447/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20240812080221,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240812080221/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20240918191952,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240918191952/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20241201144435,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20241201144435/neu.insolvenzbekanntmachungen.de/robots.txt
+insol_robots_neu,20261120000000,route=exclude tdm_notice=False access_notice=False groups=1,,,,corpus 20 Nov 2026
+insol_faq,20221225115624,clause_found=True clause_sig=37bce828 chars=11559,,,,https://web.archive.org/web/20221225115624/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20240716090045,clause_found=True clause_sig=37bce828 chars=11559,raw_change,,,https://web.archive.org/web/20240716090045/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20241129131550,clause_found=True clause_sig=37bce828 chars=11559,,,,https://web.archive.org/web/20241129131550/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20250207111439,clause_found=True clause_sig=37bce828 chars=11559,raw_change,,,https://web.archive.org/web/20250207111439/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20250416053358,clause_found=True clause_sig=37bce828 chars=11722,raw_change,,,https://web.archive.org/web/20250416053358/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260127184619,clause_found=True clause_sig=37bce828 chars=11723,raw_change,,,https://web.archive.org/web/20260127184619/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260611100119,clause_found=True clause_sig=37bce828 chars=11723,,,,https://web.archive.org/web/20260611100119/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260913225206,clause_found=True clause_sig=37bce828 chars=11722,raw_change,,,https://web.archive.org/web/20260913225206/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20261013103013,clause_found=True clause_sig=37bce828 chars=11722,,,,https://web.archive.org/web/20261013103013/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20261120000000,clause_found=True clause_sig=37bce828 chars=11722,,,,corpus 20 Nov 2026

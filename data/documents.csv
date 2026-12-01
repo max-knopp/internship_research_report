@@ -1,0 +1,20 @@
+id,case,document,url,archived_url,archived_date
+A1.1,1 Google News,robots.txt of news.google.com,https://news.google.com/robots.txt,https://web.archive.org/web/20261008014546/https://news.google.com/robots.txt,2026-10-08
+A1.2,1 Google News,Google Terms of Service,https://policies.google.com/terms,https://web.archive.org/web/20261016000009/https://policies.google.com/terms,2026-10-16
+A2.1,2 Rheinische Post,"robots.txt of rp-online.de, with legal notice on text and data mining",https://rp-online.de/robots.txt,https://web.archive.org/web/20260501001338/https://rp-online.de/robots.txt,2026-05-01
+A2.2,2 Rheinische Post,"Terms of use of rp-online.de (AGB für die Nutzung von RP ONLINE), § 3",https://rp-online.de/info/agb/mitglied/,https://web.archive.org/web/20261016175958/https://rp-online.de/info/agb/mitglied/,2026-10-16
+A2.3,2 Rheinische Post,"§ 44b, §§ 87f–87g UrhG",https://www.gesetze-im-internet.de/urhg/,,
+A2.4,2 Rheinische Post,"TDMRep file of rp-online.de (not available, the address returns a web page)",https://rp-online.de/.well-known/tdmrep.json,,
+A2.5,2 Rheinische Post,Terms for licensing articles of the Rheinische Post (AGB für die Nutzung von Artikeln),https://rp-online.de/info/agb/nutzung_artikel/,https://web.archive.org/web/20261020121537/https://rp-online.de/info/agb/nutzung_artikel/,2026-10-20
+A3.1,3 Kleinanzeigen,robots.txt of kleinanzeigen.de,https://www.kleinanzeigen.de/robots.txt,https://web.archive.org/web/20260816135624/https://www.kleinanzeigen.de/robots.txt,2026-08-16
+A3.2,3 Kleinanzeigen,Kleinanzeigen terms of use (Nutzungsbedingungen),https://themen.kleinanzeigen.de/nutzungsbedingungen/,https://web.archive.org/web/20261003184253/https://themen.kleinanzeigen.de/nutzungsbedingungen/,2026-10-03
+A3.3,3 Kleinanzeigen,§ 87b UrhG,https://www.gesetze-im-internet.de/urhg/__87b.html,,
+A4.1,4 Arbeitsagentur,robots.txt of arbeitsagentur.de,https://www.arbeitsagentur.de/robots.txt,https://web.archive.org/web/20260928153238/https://www.arbeitsagentur.de/robots.txt,2026-09-28
+A4.2,4 Arbeitsagentur,"robots.txt of rest.arbeitsagentur.de (not retrievable, HTTP 403)",https://rest.arbeitsagentur.de/robots.txt,,
+A4.3,4 Arbeitsagentur,Terms of use of arbeitsagentur.de (Nutzungsbedingungen),https://www.arbeitsagentur.de/nutzungsbedingungen,https://web.archive.org/web/20260928153619/https://www.arbeitsagentur.de/nutzungsbedingungen,2026-09-28
+A4.4,4 Arbeitsagentur,bundesAPI: Jobsuche API documentation,https://github.com/bundesAPI/jobsuche-api,https://web.archive.org/web/20260413152803/https://github.com/bundesAPI/jobsuche-api,2026-04-13
+A5.1,5 Insolvency portal,robots.txt of the insolvency portal,https://neu.insolvenzbekanntmachungen.de/robots.txt,https://web.archive.org/web/20241201144435/https://neu.insolvenzbekanntmachungen.de/robots.txt,2024-12-01
+A5.2,5 Insolvency portal,"FAQ of the insolvency portal (questions 4, 6, 14–16)",https://neu.insolvenzbekanntmachungen.de/ap/faq.jsf,https://web.archive.org/web/20261013103013/https://neu.insolvenzbekanntmachungen.de/ap/faq.jsf,2026-10-13
+A5.3,5 Insolvency portal,§ 9 InsO,https://www.gesetze-im-internet.de/inso/__9.html,,
+A5.4,5 Insolvency portal,§§ 1–3 InsBekV,https://www.gesetze-im-internet.de/insobekv/,,
+A5.5,5 Insolvency portal,§ 5 UrhG,https://www.gesetze-im-internet.de/urhg/__5.html,,

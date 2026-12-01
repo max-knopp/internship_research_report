@@ -1,0 +1,15 @@
+===== google_tos: 23 versions, skipped (Czech): ['20221001', '20230101']
+  original keywords, triggers: ['20240701']
+  extended keywords, triggers: ['20240701', '20250701', '20260101', '20261120']
+  additional trigger 20250701
+    added:   to access and use our services continues as long as you comply with these terms service specific additional terms which could for example include things like additional age requirements you can view copy and store these terms in pdf format
+  additional trigger 20260101
+    removed: to access and use our services continues as long as you comply with these terms service specific additional terms which could for example include things like additional age requirements you can view copy and store these terms in pdf format
+  additional trigger 20261120
+    added:   to access and use our services continues as long as you comply with these terms service specific additional terms which could for example include things like additional age requirements you can view copy and store these terms in pdf format
+===== ka_terms: 25 versions
+  original keywords, triggers: ['20230701']
+  extended keywords, triggers: ['20230701']
+===== ba_terms: 15 versions
+  original keywords, triggers: ['20261120']
+  extended keywords, triggers: ['20261120']

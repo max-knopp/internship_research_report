@@ -1,0 +1,5 @@
+# downloaded archive captures and the provider copies of 20 Nov 2026 are not redistributed
+data/wayback/
+data/final/
+__pycache__/
+.DS_Store
