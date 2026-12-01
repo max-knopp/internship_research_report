@@ -66,31 +66,31 @@ gnews_robots,20260401034817,route=exclude tdm_notice=False access_notice=False g
 gnews_robots,20260502044749,route=exclude tdm_notice=False access_notice=False groups=3,,,,https://web.archive.org/web/20260502044749/news.google.com/robots.txt
 gnews_robots,20261008014546,route=exclude tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20261008014546/news.google.com/robots.txt
 gnews_robots,20261120000000,route=exclude tdm_notice=False access_notice=False groups=3,,,,corpus 20 Nov 2026
-google_tos,20210101001518,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210101001518/policies.google.com/terms
-google_tos,20210401002404,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210401002404/policies.google.com/terms
-google_tos,20210701000947,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20210701000947/policies.google.com/terms
-google_tos,20211001010321,clause_found=False clause_sig=d41d8cd9 chars=26409,,,,https://web.archive.org/web/20211001010321/policies.google.com/terms
-google_tos,20220101001236,clause_found=False clause_sig=d41d8cd9 chars=26687,raw_change,,,https://web.archive.org/web/20220101001236/policies.google.com/terms
-google_tos,20220401000121,clause_found=False clause_sig=d41d8cd9 chars=26155,raw_change,,,https://web.archive.org/web/20220401000121/policies.google.com/terms
-google_tos,20220701002137,clause_found=False clause_sig=d41d8cd9 chars=26155,,,,https://web.archive.org/web/20220701002137/policies.google.com/terms
-google_tos,20221001000532,clause_found=False clause_sig=d41d8cd9 chars=27414,raw_change,,,https://web.archive.org/web/20221001000532/policies.google.com/terms
-google_tos,20230101003631,clause_found=False clause_sig=d41d8cd9 chars=27414,,,,https://web.archive.org/web/20230101003631/policies.google.com/terms
-google_tos,20230401000407,clause_found=False clause_sig=d41d8cd9 chars=27107,raw_change,,,https://web.archive.org/web/20230401000407/policies.google.com/terms
-google_tos,20230701004051,clause_found=False clause_sig=d41d8cd9 chars=26155,raw_change,,,https://web.archive.org/web/20230701004051/policies.google.com/terms
-google_tos,20231001001204,clause_found=False clause_sig=d41d8cd9 chars=26175,raw_change,,,https://web.archive.org/web/20231001001204/policies.google.com/terms
-google_tos,20240101000806,clause_found=False clause_sig=d41d8cd9 chars=26191,raw_change,,,https://web.archive.org/web/20240101000806/policies.google.com/terms
-google_tos,20240401003805,clause_found=False clause_sig=d41d8cd9 chars=26191,,,,https://web.archive.org/web/20240401003805/policies.google.com/terms
-google_tos,20240701002139,clause_found=True clause_sig=c743357f chars=28460,raw_change,TRIGGER,tary information except as allowed by applicable law using automated means to access content from any of our services in violation of the machine readable instructions on our web pages for example robots txt files that disallow crawling training or other activities using ai generated content from our services to develop machine learning models or related ai technology hiding or misrepresenting who you are in order to violate these terms providing services that encourage others to violate these terms permission to use your content some of our services are designed to let you upload submit store,https://web.archive.org/web/20240701002139/policies.google.com/terms
-google_tos,20241001002058,clause_found=True clause_sig=c743357f chars=28486,raw_change,,,https://web.archive.org/web/20241001002058/policies.google.com/terms
-google_tos,20250101002850,clause_found=True clause_sig=c743357f chars=28486,,,,https://web.archive.org/web/20250101002850/policies.google.com/terms
-google_tos,20250401002653,clause_found=True clause_sig=c743357f chars=28585,raw_change,,,https://web.archive.org/web/20250401002653/policies.google.com/terms
-google_tos,20250701012955,clause_found=True clause_sig=c743357f chars=35676,raw_change,,,https://web.archive.org/web/20250701012955/policies.google.com/terms
-google_tos,20251001000714,clause_found=True clause_sig=c743357f chars=35708,raw_change,,,https://web.archive.org/web/20251001000714/policies.google.com/terms
-google_tos,20260101001958,clause_found=True clause_sig=c743357f chars=29023,raw_change,,,https://web.archive.org/web/20260101001958/policies.google.com/terms
-google_tos,20260401000041,clause_found=True clause_sig=c743357f chars=29023,,,,https://web.archive.org/web/20260401000041/policies.google.com/terms
-google_tos,20260701005255,clause_found=True clause_sig=c743357f chars=28835,raw_change,,,https://web.archive.org/web/20260701005255/policies.google.com/terms
-google_tos,20261001013015,clause_found=True clause_sig=c743357f chars=29494,raw_change,,,https://web.archive.org/web/20261001013015/policies.google.com/terms
-google_tos,20261120000000,clause_found=True clause_sig=c743357f chars=35748,raw_change,,,corpus 20 Nov 2026
+google_tos,20210101001518,clause_found=True clause_sig=24bd85ad chars=26409,,,,https://web.archive.org/web/20210101001518/policies.google.com/terms
+google_tos,20210401002404,clause_found=True clause_sig=24bd85ad chars=26409,,,,https://web.archive.org/web/20210401002404/policies.google.com/terms
+google_tos,20210701000947,clause_found=True clause_sig=24bd85ad chars=26409,,,,https://web.archive.org/web/20210701000947/policies.google.com/terms
+google_tos,20211001010321,clause_found=True clause_sig=24bd85ad chars=26409,,,,https://web.archive.org/web/20211001010321/policies.google.com/terms
+google_tos,20220101001236,clause_found=True clause_sig=24bd85ad chars=26687,raw_change,,,https://web.archive.org/web/20220101001236/policies.google.com/terms
+google_tos,20220401000121,clause_found=True clause_sig=aecba1e8 chars=26155,raw_change,TRIGGER,comply with applicable laws including export control sanctions and human trafficking laws respect the rights of others including privacy and intellectual property rights don t abuse or harm others or yourself or threaten or encourage such abuse or harm for example by misleading defrauding illegally impersonating defaming bullying harassing or stalking others don t abuse harm interfere with or disrupt the services for example by accessing or using them in fraudulent or deceptive ways introducing malware or spamming hacking or bypassing our systems or protective measures | other content finally ,https://web.archive.org/web/20220401000121/policies.google.com/terms
+google_tos,20220701002137,clause_found=True clause_sig=aecba1e8 chars=26155,,,,https://web.archive.org/web/20220701002137/policies.google.com/terms
+google_tos,20221001000532,other language (not evaluated),,,,https://web.archive.org/web/20221001000532/policies.google.com/terms
+google_tos,20230101003631,other language (not evaluated),,,,https://web.archive.org/web/20230101003631/policies.google.com/terms
+google_tos,20230401000407,clause_found=True clause_sig=aecba1e8 chars=27107,raw_change,,,https://web.archive.org/web/20230401000407/policies.google.com/terms
+google_tos,20230701004051,clause_found=True clause_sig=aecba1e8 chars=26155,raw_change,,,https://web.archive.org/web/20230701004051/policies.google.com/terms
+google_tos,20231001001204,clause_found=True clause_sig=aecba1e8 chars=26175,raw_change,,,https://web.archive.org/web/20231001001204/policies.google.com/terms
+google_tos,20240101000806,clause_found=True clause_sig=aecba1e8 chars=26191,raw_change,,,https://web.archive.org/web/20240101000806/policies.google.com/terms
+google_tos,20240401003805,clause_found=True clause_sig=aecba1e8 chars=26191,,,,https://web.archive.org/web/20240401003805/policies.google.com/terms
+google_tos,20240701002139,clause_found=True clause_sig=b536a6d9 chars=28460,raw_change,TRIGGER,introducing malware spamming hacking or bypassing our systems or protective measures jailbreaking adversarial prompting or prompt injection except as part of our safety and bug testing programs accessing or using our services or content in fraudulent or deceptive ways such as | other content finally some of our services give you access to content that belongs to other people or organizations for example a store owner s description of their own business or a newspaper article displayed in google news | phishing creating fake accounts or content including fake reviews misleading others into thin,https://web.archive.org/web/20240701002139/policies.google.com/terms
+google_tos,20241001002058,clause_found=True clause_sig=b536a6d9 chars=28486,raw_change,,,https://web.archive.org/web/20241001002058/policies.google.com/terms
+google_tos,20250101002850,clause_found=True clause_sig=b536a6d9 chars=28486,,,,https://web.archive.org/web/20250101002850/policies.google.com/terms
+google_tos,20250401002653,clause_found=True clause_sig=b536a6d9 chars=28585,raw_change,,,https://web.archive.org/web/20250401002653/policies.google.com/terms
+google_tos,20250701012955,clause_found=True clause_sig=b536a6d9 chars=35676,raw_change,,,https://web.archive.org/web/20250701012955/policies.google.com/terms
+google_tos,20251001000714,clause_found=True clause_sig=b536a6d9 chars=35708,raw_change,,,https://web.archive.org/web/20251001000714/policies.google.com/terms
+google_tos,20260101001958,clause_found=True clause_sig=b536a6d9 chars=29023,raw_change,,,https://web.archive.org/web/20260101001958/policies.google.com/terms
+google_tos,20260401000041,clause_found=True clause_sig=b536a6d9 chars=29023,,,,https://web.archive.org/web/20260401000041/policies.google.com/terms
+google_tos,20260701005255,clause_found=True clause_sig=b536a6d9 chars=28835,raw_change,,,https://web.archive.org/web/20260701005255/policies.google.com/terms
+google_tos,20261001013015,clause_found=True clause_sig=b536a6d9 chars=29494,raw_change,,,https://web.archive.org/web/20261001013015/policies.google.com/terms
+google_tos,20261120000000,clause_found=True clause_sig=b536a6d9 chars=35748,raw_change,,,corpus 20 Nov 2026
 rp_robots,20210101124356,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210101124356/www.rp-online.de/robots.txt
 rp_robots,20210201095849,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210201095849/www.rp-online.de/robots.txt
 rp_robots,20210301073903,route=allow tdm_notice=False access_notice=False groups=1,raw_change,,,https://web.archive.org/web/20210301073903/www.rp-online.de/robots.txt
@@ -157,25 +157,25 @@ rp_robots,20260301003336,route=allow tdm_notice=False access_notice=False groups
 rp_robots,20260401000245,route=allow tdm_notice=False access_notice=False groups=3,raw_change,,,https://web.archive.org/web/20260401000245/www.rp-online.de/robots.txt
 rp_robots,20260501001338,route=allow tdm_notice=True access_notice=True groups=3,raw_change,TRIGGER,,https://web.archive.org/web/20260501001338/www.rp-online.de/robots.txt
 rp_robots,20261120000000,route=allow tdm_notice=True access_notice=True groups=3,raw_change,,,corpus 20 Nov 2026
-rp_terms,20210415092307,clause_found=True clause_sig=cc57a186 chars=15511,,,,https://web.archive.org/web/20210415092307/rp-online.de/info/agb/mitglied/
-rp_terms,20210705043052,clause_found=True clause_sig=cc57a186 chars=15471,raw_change,,,https://web.archive.org/web/20210705043052/rp-online.de/info/agb/mitglied/
-rp_terms,20211005225219,clause_found=True clause_sig=cc57a186 chars=15483,raw_change,,,https://web.archive.org/web/20211005225219/rp-online.de/info/agb/mitglied/
-rp_terms,20220119180833,clause_found=True clause_sig=cc57a186 chars=15820,raw_change,,,https://web.archive.org/web/20220119180833/rp-online.de/info/agb/mitglied/
-rp_terms,20220402004903,clause_found=True clause_sig=cc57a186 chars=15745,raw_change,,,https://web.archive.org/web/20220402004903/rp-online.de/info/agb/mitglied/
-rp_terms,20221002115858,clause_found=True clause_sig=cc57a186 chars=15805,raw_change,,,https://web.archive.org/web/20221002115858/rp-online.de/info/agb/mitglied/
-rp_terms,20230102124947,clause_found=True clause_sig=cc57a186 chars=15227,raw_change,,,https://web.archive.org/web/20230102124947/rp-online.de/info/agb/mitglied/
-rp_terms,20230704203852,clause_found=True clause_sig=cc57a186 chars=17996,raw_change,,,https://web.archive.org/web/20230704203852/rp-online.de/info/agb/mitglied/
-rp_terms,20240414163207,clause_found=True clause_sig=5ac19f20 chars=18401,raw_change,TRIGGER,3 rechte an den inhalten die inhalte von rp online de dürfen nur für eigene persönliche zwecke verwendet werden | ferner ist das kopieren verwerten vertreiben veröffentlichen sowie eine sonstige nutzung der inhalte von rp online de für eigene oder fremde gewerbliche zwecke untersagt,https://web.archive.org/web/20240414163207/rp-online.de/info/agb/mitglied/
-rp_terms,20240722000947,clause_found=True clause_sig=1e89bdb8 chars=20978,raw_change,TRIGGER,44b urhg behält sich rp online de ausdrücklich vor | crawler spider text data mining die indexierung dieser für eine suche oder die automatisierte analyse auswertung oder aufbereitung in sonstiger weise sowie die nutzung für rss feeds | und data mining im sinne von art | vorbehalt der rechte für text und data mining sowie für künstliche intelligenz jegliche nutzung ihrer inhalte für text und data mining im sinne von art,https://web.archive.org/web/20240722000947/rp-online.de/info/agb/mitglied/
-rp_terms,20241005004017,clause_found=True clause_sig=1e89bdb8 chars=20942,raw_change,,,https://web.archive.org/web/20241005004017/rp-online.de/info/agb/mitglied/
-rp_terms,20250114140810,clause_found=True clause_sig=1e89bdb8 chars=21009,raw_change,,,https://web.archive.org/web/20250114140810/rp-online.de/info/agb/mitglied/
-rp_terms,20250416112923,clause_found=True clause_sig=1e89bdb8 chars=20481,raw_change,,,https://web.archive.org/web/20250416112923/rp-online.de/info/agb/mitglied/
-rp_terms,20250723203632,clause_found=True clause_sig=1e89bdb8 chars=20266,raw_change,,,https://web.archive.org/web/20250723203632/rp-online.de/info/agb/mitglied/
-rp_terms,20251001204644,clause_found=True clause_sig=1e89bdb8 chars=20088,raw_change,,,https://web.archive.org/web/20251001204644/rp-online.de/info/agb/mitglied/
-rp_terms,20260102002704,clause_found=True clause_sig=1e89bdb8 chars=20075,raw_change,,,https://web.archive.org/web/20260102002704/rp-online.de/info/agb/mitglied/
-rp_terms,20260401120333,clause_found=True clause_sig=1e89bdb8 chars=20087,raw_change,,,https://web.archive.org/web/20260401120333/rp-online.de/info/agb/mitglied/
-rp_terms,20260717105705,clause_found=True clause_sig=1e89bdb8 chars=20483,raw_change,,,https://web.archive.org/web/20260717105705/rp-online.de/info/agb/mitglied/
-rp_terms,20261001091842,clause_found=True clause_sig=1e89bdb8 chars=20487,raw_change,,,https://web.archive.org/web/20261001091842/rp-online.de/info/agb/mitglied/
+rp_terms,20210415092307,clause_found=True clause_sig=59af8899 chars=15511,,,,https://web.archive.org/web/20210415092307/rp-online.de/info/agb/mitglied/
+rp_terms,20210705043052,clause_found=True clause_sig=59af8899 chars=15471,raw_change,,,https://web.archive.org/web/20210705043052/rp-online.de/info/agb/mitglied/
+rp_terms,20211005225219,clause_found=True clause_sig=59af8899 chars=15483,raw_change,,,https://web.archive.org/web/20211005225219/rp-online.de/info/agb/mitglied/
+rp_terms,20220119180833,clause_found=True clause_sig=59af8899 chars=15820,raw_change,,,https://web.archive.org/web/20220119180833/rp-online.de/info/agb/mitglied/
+rp_terms,20220402004903,clause_found=True clause_sig=59af8899 chars=15745,raw_change,,,https://web.archive.org/web/20220402004903/rp-online.de/info/agb/mitglied/
+rp_terms,20221002115858,clause_found=True clause_sig=59af8899 chars=15805,raw_change,,,https://web.archive.org/web/20221002115858/rp-online.de/info/agb/mitglied/
+rp_terms,20230102124947,clause_found=True clause_sig=59af8899 chars=15227,raw_change,,,https://web.archive.org/web/20230102124947/rp-online.de/info/agb/mitglied/
+rp_terms,20230704203852,clause_found=True clause_sig=59af8899 chars=17996,raw_change,,,https://web.archive.org/web/20230704203852/rp-online.de/info/agb/mitglied/
+rp_terms,20240414163207,clause_found=True clause_sig=84faaa3a chars=18401,raw_change,TRIGGER,3 rechte an den inhalten die inhalte von rp online de dürfen nur für eigene persönliche zwecke verwendet werden | die weitergabe von inhalten von rp online de an dritte ist auch auszugsweise nur dann gestattet wenn rp online de dies elektronisch unterstützt oder eine einwilligung vorliegt | ein räumt er insoweit rp online de unentgeltlich ein umfassendes räumlich und zeitlich unbegrenztes nutzungsrecht an den inhalten zur entsprechenden weiterverbreitung auf rp online de sowie in der printausgabe der rheinische post einschließlich des rechts zur bearbeitung umgestaltung und übersetzung zur ele,https://web.archive.org/web/20240414163207/rp-online.de/info/agb/mitglied/
+rp_terms,20240722000947,clause_found=True clause_sig=97f3de6c chars=20978,raw_change,TRIGGER,3 rechte an den inhalten nutzung durch berechtigte nutzer sämtliche inhalte der produkte von rp online de sind urheberrechtlich geschützt und dürfen vom berechtigten nutzer nur für eigene informationszwecke verwendet werden | 44b urhg behält sich rp online de ausdrücklich vor | crawler spider text data mining die indexierung dieser für eine suche oder die automatisierte analyse auswertung oder aufbereitung in sonstiger weise sowie die nutzung für rss feeds | die nutzung der inhalte zum aufbau eines datenbanksystems eines elektronischen archivs oder eines elektronischen pressespiegels durch ges,https://web.archive.org/web/20240722000947/rp-online.de/info/agb/mitglied/
+rp_terms,20241005004017,clause_found=True clause_sig=97f3de6c chars=20942,raw_change,,,https://web.archive.org/web/20241005004017/rp-online.de/info/agb/mitglied/
+rp_terms,20250114140810,clause_found=True clause_sig=97f3de6c chars=21009,raw_change,,,https://web.archive.org/web/20250114140810/rp-online.de/info/agb/mitglied/
+rp_terms,20250416112923,clause_found=True clause_sig=97f3de6c chars=20481,raw_change,,,https://web.archive.org/web/20250416112923/rp-online.de/info/agb/mitglied/
+rp_terms,20250723203632,clause_found=True clause_sig=97f3de6c chars=20266,raw_change,,,https://web.archive.org/web/20250723203632/rp-online.de/info/agb/mitglied/
+rp_terms,20251001204644,clause_found=True clause_sig=97f3de6c chars=20088,raw_change,,,https://web.archive.org/web/20251001204644/rp-online.de/info/agb/mitglied/
+rp_terms,20260102002704,clause_found=True clause_sig=97f3de6c chars=20075,raw_change,,,https://web.archive.org/web/20260102002704/rp-online.de/info/agb/mitglied/
+rp_terms,20260401120333,clause_found=True clause_sig=97f3de6c chars=20087,raw_change,,,https://web.archive.org/web/20260401120333/rp-online.de/info/agb/mitglied/
+rp_terms,20260717105705,clause_found=True clause_sig=97f3de6c chars=20483,raw_change,,,https://web.archive.org/web/20260717105705/rp-online.de/info/agb/mitglied/
+rp_terms,20261001091842,clause_found=True clause_sig=97f3de6c chars=20487,raw_change,,,https://web.archive.org/web/20261001091842/rp-online.de/info/agb/mitglied/
 ka_robots,20210130170825,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210130170825/www.ebay-kleinanzeigen.de/robots.txt
 ka_robots,20210305094510,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210305094510/www.ebay-kleinanzeigen.de/robots.txt
 ka_robots,20210402113425,route=allow/exclude tdm_notice=False access_notice=False groups=4,,,,https://web.archive.org/web/20210402113425/www.ebay-kleinanzeigen.de/robots.txt
@@ -238,31 +238,31 @@ ka_robots,20260401045009,route=allow/exclude tdm_notice=False access_notice=Fals
 ka_robots,20260501060039,route=allow/exclude tdm_notice=False access_notice=False groups=10,,,,https://web.archive.org/web/20260501060039/www.kleinanzeigen.de/robots.txt
 ka_robots,20260816135624,route=allow/exclude tdm_notice=False access_notice=False groups=10,raw_change,,,https://web.archive.org/web/20260816135624/www.kleinanzeigen.de/robots.txt
 ka_robots,20261120000000,route=allow/exclude tdm_notice=False access_notice=False groups=10,raw_change,,,corpus 20 Nov 2026
-ka_terms,20210106104226,clause_found=True clause_sig=6d6811e3 chars=39081,,,,https://web.archive.org/web/20210106104226/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20210411220859,clause_found=True clause_sig=6d6811e3 chars=39073,raw_change,,,https://web.archive.org/web/20210411220859/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20210701190457,clause_found=True clause_sig=6d6811e3 chars=39030,raw_change,,,https://web.archive.org/web/20210701190457/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20211005225841,clause_found=True clause_sig=6d6811e3 chars=38984,raw_change,,,https://web.archive.org/web/20211005225841/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20220102084341,clause_found=True clause_sig=6d6811e3 chars=38950,raw_change,,,https://web.archive.org/web/20220102084341/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20220409172637,clause_found=True clause_sig=6d6811e3 chars=39178,raw_change,,,https://web.archive.org/web/20220409172637/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20220703101031,clause_found=True clause_sig=6d6811e3 chars=39251,raw_change,,,https://web.archive.org/web/20220703101031/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20221010084958,clause_found=True clause_sig=6d6811e3 chars=39304,raw_change,,,https://web.archive.org/web/20221010084958/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20230102163848,clause_found=True clause_sig=6d6811e3 chars=39237,raw_change,,,https://web.archive.org/web/20230102163848/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20230401011159,clause_found=True clause_sig=6d6811e3 chars=39284,raw_change,,,https://web.archive.org/web/20230401011159/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20230701144017,clause_found=True clause_sig=7f414e04 chars=38358,raw_change,TRIGGER,ohne die ausdrückliche schriftliche zustimmung von kleinanzeigen crawler spider scraper oder andere automatisierte mechanismen zu nutzen um auf die kleinanzeigen dienste zuzugreifen und inhalte zu sammeln informationen insbesondere e mail adressen oder rufnummern über andere nutzer ohne die vorherige einwilligung der nutzer zu sammeln bzw,https://web.archive.org/web/20230701144017/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20231004172524,clause_found=True clause_sig=7f414e04 chars=38299,raw_change,,,https://web.archive.org/web/20231004172524/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20240105100934,clause_found=True clause_sig=7f414e04 chars=38289,raw_change,,,https://web.archive.org/web/20240105100934/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20240403141242,clause_found=True clause_sig=7f414e04 chars=56051,raw_change,,,https://web.archive.org/web/20240403141242/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20240704041025,clause_found=True clause_sig=7f414e04 chars=56078,raw_change,,,https://web.archive.org/web/20240704041025/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20241004230310,clause_found=True clause_sig=7f414e04 chars=56112,raw_change,,,https://web.archive.org/web/20241004230310/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20250108150651,clause_found=True clause_sig=7f414e04 chars=56097,raw_change,,,https://web.archive.org/web/20250108150651/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20250401094321,clause_found=True clause_sig=7f414e04 chars=56088,raw_change,,,https://web.archive.org/web/20250401094321/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20250703095949,clause_found=True clause_sig=7f414e04 chars=56137,raw_change,,,https://web.archive.org/web/20250703095949/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20251001065311,clause_found=True clause_sig=7f414e04 chars=56131,raw_change,,,https://web.archive.org/web/20251001065311/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20260101200304,clause_found=True clause_sig=7f414e04 chars=56200,raw_change,,,https://web.archive.org/web/20260101200304/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20260403071725,clause_found=True clause_sig=7f414e04 chars=56216,raw_change,,,https://web.archive.org/web/20260403071725/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20260701112355,clause_found=True clause_sig=7f414e04 chars=54563,raw_change,,,https://web.archive.org/web/20260701112355/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20261003184253,clause_found=True clause_sig=7f414e04 chars=54563,,,,https://web.archive.org/web/20261003184253/themen.kleinanzeigen.de/nutzungsbedingungen/
-ka_terms,20261120000000,clause_found=True clause_sig=7f414e04 chars=54564,raw_change,,,corpus 20 Nov 2026
+ka_terms,20210106104226,clause_found=True clause_sig=01342efc chars=39081,,,,https://web.archive.org/web/20210106104226/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20210411220859,clause_found=True clause_sig=01342efc chars=39073,raw_change,,,https://web.archive.org/web/20210411220859/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20210701190457,clause_found=True clause_sig=01342efc chars=39030,raw_change,,,https://web.archive.org/web/20210701190457/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20211005225841,clause_found=True clause_sig=01342efc chars=38984,raw_change,,,https://web.archive.org/web/20211005225841/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220102084341,clause_found=True clause_sig=01342efc chars=38950,raw_change,,,https://web.archive.org/web/20220102084341/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220409172637,clause_found=True clause_sig=01342efc chars=39178,raw_change,,,https://web.archive.org/web/20220409172637/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20220703101031,clause_found=True clause_sig=01342efc chars=39251,raw_change,,,https://web.archive.org/web/20220703101031/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20221010084958,clause_found=True clause_sig=01342efc chars=39304,raw_change,,,https://web.archive.org/web/20221010084958/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230102163848,clause_found=True clause_sig=01342efc chars=39237,raw_change,,,https://web.archive.org/web/20230102163848/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230401011159,clause_found=True clause_sig=01342efc chars=39284,raw_change,,,https://web.archive.org/web/20230401011159/themen.ebay-kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20230701144017,clause_found=True clause_sig=78b835be chars=38358,raw_change,TRIGGER,5 besondere pflichten des nutzers der nutzer ist verpflichtet alle handlungen zu unterlassen die den sicheren betrieb der kleinanzeigen dienste gefährden oder andere nutzer belästigen könnten oder die sonst über eine bestimmungsgemäße nutzung der kleinanzeigen dienste hinausgehen | das eigentum anderer nutzer schädigen könnten die infrastruktur der kleinanzeigen dienste einer übermäßigen belastung auszusetzen oder auf andere weise das funktionieren der kleinanzeigen dienste zu stören oder zu gefährden inhalte von kleinanzeigen ohne vorherige einwilligung von kleinanzeigen zu vervielfältigen öf,https://web.archive.org/web/20230701144017/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20231004172524,clause_found=True clause_sig=78b835be chars=38299,raw_change,,,https://web.archive.org/web/20231004172524/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240105100934,clause_found=True clause_sig=78b835be chars=38289,raw_change,,,https://web.archive.org/web/20240105100934/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240403141242,clause_found=True clause_sig=78b835be chars=56051,raw_change,,,https://web.archive.org/web/20240403141242/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20240704041025,clause_found=True clause_sig=78b835be chars=56078,raw_change,,,https://web.archive.org/web/20240704041025/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20241004230310,clause_found=True clause_sig=78b835be chars=56112,raw_change,,,https://web.archive.org/web/20241004230310/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250108150651,clause_found=True clause_sig=78b835be chars=56097,raw_change,,,https://web.archive.org/web/20250108150651/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250401094321,clause_found=True clause_sig=78b835be chars=56088,raw_change,,,https://web.archive.org/web/20250401094321/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20250703095949,clause_found=True clause_sig=78b835be chars=56137,raw_change,,,https://web.archive.org/web/20250703095949/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20251001065311,clause_found=True clause_sig=78b835be chars=56131,raw_change,,,https://web.archive.org/web/20251001065311/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260101200304,clause_found=True clause_sig=78b835be chars=56200,raw_change,,,https://web.archive.org/web/20260101200304/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260403071725,clause_found=True clause_sig=78b835be chars=56216,raw_change,,,https://web.archive.org/web/20260403071725/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20260701112355,clause_found=True clause_sig=78b835be chars=54563,raw_change,,,https://web.archive.org/web/20260701112355/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20261003184253,clause_found=True clause_sig=78b835be chars=54563,,,,https://web.archive.org/web/20261003184253/themen.kleinanzeigen.de/nutzungsbedingungen/
+ka_terms,20261120000000,clause_found=True clause_sig=78b835be chars=54564,raw_change,,,corpus 20 Nov 2026
 ba_robots,20210131221525,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210131221525/www.arbeitsagentur.de/robots.txt
 ba_robots,20210215134730,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210215134730/www.arbeitsagentur.de/robots.txt
 ba_robots,20210306041706,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210306041706/www.arbeitsagentur.de/robots.txt
@@ -330,21 +330,21 @@ ba_robots,20260401003609,route=allow tdm_notice=False access_notice=False groups
 ba_robots,20260501042444,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260501042444/www.arbeitsagentur.de/robots.txt
 ba_robots,20260928153238,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20260928153238/www.arbeitsagentur.de/robots.txt
 ba_robots,20261120000000,route=allow tdm_notice=False access_notice=False groups=1,,,,corpus 20 Nov 2026
-ba_terms,20240525231331,clause_found=True clause_sig=9b6fc47c chars=23637,,,,https://web.archive.org/web/20240525231331/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20240715131805,clause_found=True clause_sig=9b6fc47c chars=23637,,,,https://web.archive.org/web/20240715131805/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20240916050045,clause_found=True clause_sig=9b6fc47c chars=23275,raw_change,,,https://web.archive.org/web/20240916050045/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20250207035954,clause_found=True clause_sig=9b6fc47c chars=23420,raw_change,,,https://web.archive.org/web/20250207035954/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20250508185857,clause_found=True clause_sig=9b6fc47c chars=24424,raw_change,,,https://web.archive.org/web/20250508185857/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20250608211844,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250608211844/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20250824184752,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250824184752/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20250906031151,clause_found=True clause_sig=9b6fc47c chars=24424,,,,https://web.archive.org/web/20250906031151/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20251212150531,clause_found=True clause_sig=9b6fc47c chars=24117,raw_change,,,https://web.archive.org/web/20251212150531/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20260107171335,clause_found=True clause_sig=9b6fc47c chars=24117,raw_change,,,https://web.archive.org/web/20260107171335/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20260414021453,clause_found=True clause_sig=9b6fc47c chars=24077,raw_change,,,https://web.archive.org/web/20260414021453/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20260610092820,clause_found=True clause_sig=9b6fc47c chars=24077,,,,https://web.archive.org/web/20260610092820/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20260716222616,clause_found=True clause_sig=9b6fc47c chars=24313,raw_change,,,https://web.archive.org/web/20260716222616/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20260928153619,clause_found=True clause_sig=9b6fc47c chars=24313,raw_change,,,https://web.archive.org/web/20260928153619/www.arbeitsagentur.de/nutzungsbedingungen
-ba_terms,20261120000000,clause_found=True clause_sig=c3d65e22 chars=24737,raw_change,TRIGGER,es ist insbesondere nicht zulässig robots webspider oder ähnliche technologien einzusetzen unautorisiert kommunikations bzw,corpus 20 Nov 2026
+ba_terms,20240525231331,clause_found=True clause_sig=9872fd4a chars=23637,,,,https://web.archive.org/web/20240525231331/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20240715131805,clause_found=True clause_sig=9872fd4a chars=23637,,,,https://web.archive.org/web/20240715131805/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20240916050045,clause_found=True clause_sig=2710db28 chars=23275,raw_change,TRIGGER,diese daten darf der arbeitgeber ausschließlich für die konkrete stellenbesetzung nutzen und nicht an dritte weitergeben vgl | eine weitergabe der bewerbungen an dritte ist ohne ausdrückliches einverständnis der bewerberin oder des bewerbers nicht zulässig und kann ggf | es ist nicht zulässig die pflichteingaben dadurch zu umgehen dass pflichtfelder nur mit einzelzeichen belegt oder redundante informationen in mehrere felder hineinkopiert werden | programmierschnittstellen entgegen dem von der ba beabsichtigten zweck zu verwenden und so inhalte des portals oder der apps zum zweck der datensamm,https://web.archive.org/web/20240916050045/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250207035954,clause_found=True clause_sig=2710db28 chars=23420,raw_change,,,https://web.archive.org/web/20250207035954/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250508185857,clause_found=True clause_sig=70dc8ef9 chars=24424,raw_change,TRIGGER,2 es ist nicht zulässig die pflichteingaben dadurch zu umgehen dass pflichtfelder nur mit einzelzeichen belegt oder redundante informationen in mehrere felder hineinkopiert werden | diese daten darf der arbeitgeber ausschließlich für die konkrete stellenbesetzung nutzen und nicht an dritte weitergeben vgl | eine weitergabe der bewerbungen an dritte ist ohne ausdrückliches einverständnis der bewerberin oder des bewerbers nicht zulässig und kann ggf | programmierschnittstellen entgegen dem von der ba beabsichtigten zweck zu verwenden und so inhalte des portals oder der apps zum zweck der datensa,https://web.archive.org/web/20250508185857/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250608211844,clause_found=True clause_sig=70dc8ef9 chars=24424,,,,https://web.archive.org/web/20250608211844/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250824184752,clause_found=True clause_sig=70dc8ef9 chars=24424,,,,https://web.archive.org/web/20250824184752/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20250906031151,clause_found=True clause_sig=70dc8ef9 chars=24424,,,,https://web.archive.org/web/20250906031151/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20251212150531,clause_found=True clause_sig=70dc8ef9 chars=24117,raw_change,,,https://web.archive.org/web/20251212150531/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260107171335,clause_found=True clause_sig=70dc8ef9 chars=24117,raw_change,,,https://web.archive.org/web/20260107171335/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260414021453,clause_found=True clause_sig=70dc8ef9 chars=24077,raw_change,,,https://web.archive.org/web/20260414021453/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260610092820,clause_found=True clause_sig=70dc8ef9 chars=24077,,,,https://web.archive.org/web/20260610092820/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260716222616,clause_found=True clause_sig=70dc8ef9 chars=24313,raw_change,,,https://web.archive.org/web/20260716222616/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20260928153619,clause_found=True clause_sig=70dc8ef9 chars=24313,raw_change,,,https://web.archive.org/web/20260928153619/www.arbeitsagentur.de/nutzungsbedingungen
+ba_terms,20261120000000,clause_found=True clause_sig=f574c9fc chars=24737,raw_change,TRIGGER,2 es ist nicht zulässig die pflichteingaben dadurch zu umgehen dass pflichtfelder nur mit einzelzeichen belegt oder redundante informationen in mehrere felder hineinkopiert werden | diese daten darf der arbeitgeber ausschließlich für die konkrete stellenbesetzung nutzen und nicht an dritte weitergeben vgl | eine weitergabe der bewerbungen an dritte ist ohne ausdrückliches einverständnis der bewerberin oder des bewerbers nicht zulässig und kann ggf | programmierschnittstellen einzurichten oder zu nutzen und so inhalte des portals oder der apps zum zweck der datensammlung und auswertung auszules,corpus 20 Nov 2026
 insol_robots_www,20210305045213,route=allow tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20210305045213/www.insolvenzbekanntmachungen.de/robots.txt
 insol_robots_www,20210705094845,route=exclude tdm_notice=False access_notice=False groups=1,raw_change,TRIGGER,,https://web.archive.org/web/20210705094845/www.insolvenzbekanntmachungen.de/robots.txt
 insol_robots_www,20211011195333,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20211011195333/www.insolvenzbekanntmachungen.de/robots.txt
@@ -380,13 +380,13 @@ insol_robots_neu,20240812080221,route=exclude tdm_notice=False access_notice=Fal
 insol_robots_neu,20240918191952,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20240918191952/neu.insolvenzbekanntmachungen.de/robots.txt
 insol_robots_neu,20241201144435,route=exclude tdm_notice=False access_notice=False groups=1,,,,https://web.archive.org/web/20241201144435/neu.insolvenzbekanntmachungen.de/robots.txt
 insol_robots_neu,20261120000000,route=exclude tdm_notice=False access_notice=False groups=1,,,,corpus 20 Nov 2026
-insol_faq,20221225115624,clause_found=True clause_sig=37bce828 chars=11559,,,,https://web.archive.org/web/20221225115624/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20240716090045,clause_found=True clause_sig=37bce828 chars=11559,raw_change,,,https://web.archive.org/web/20240716090045/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20241129131550,clause_found=True clause_sig=37bce828 chars=11559,,,,https://web.archive.org/web/20241129131550/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20250207111439,clause_found=True clause_sig=37bce828 chars=11559,raw_change,,,https://web.archive.org/web/20250207111439/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20250416053358,clause_found=True clause_sig=37bce828 chars=11722,raw_change,,,https://web.archive.org/web/20250416053358/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20260127184619,clause_found=True clause_sig=37bce828 chars=11723,raw_change,,,https://web.archive.org/web/20260127184619/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20260611100119,clause_found=True clause_sig=37bce828 chars=11723,,,,https://web.archive.org/web/20260611100119/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20260913225206,clause_found=True clause_sig=37bce828 chars=11722,raw_change,,,https://web.archive.org/web/20260913225206/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20261013103013,clause_found=True clause_sig=37bce828 chars=11722,,,,https://web.archive.org/web/20261013103013/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
-insol_faq,20261120000000,clause_found=True clause_sig=37bce828 chars=11722,,,,corpus 20 Nov 2026
+insol_faq,20221225115624,clause_found=True clause_sig=dc80eeb0 chars=11559,,,,https://web.archive.org/web/20221225115624/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20240716090045,clause_found=True clause_sig=dc80eeb0 chars=11559,raw_change,,,https://web.archive.org/web/20240716090045/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20241129131550,clause_found=True clause_sig=dc80eeb0 chars=11559,,,,https://web.archive.org/web/20241129131550/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20250207111439,clause_found=True clause_sig=dc80eeb0 chars=11559,raw_change,,,https://web.archive.org/web/20250207111439/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20250416053358,clause_found=True clause_sig=dc80eeb0 chars=11722,raw_change,,,https://web.archive.org/web/20250416053358/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260127184619,clause_found=True clause_sig=dc80eeb0 chars=11723,raw_change,,,https://web.archive.org/web/20260127184619/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260611100119,clause_found=True clause_sig=dc80eeb0 chars=11723,,,,https://web.archive.org/web/20260611100119/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20260913225206,clause_found=True clause_sig=dc80eeb0 chars=11722,raw_change,,,https://web.archive.org/web/20260913225206/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20261013103013,clause_found=True clause_sig=dc80eeb0 chars=11722,,,,https://web.archive.org/web/20261013103013/neu.insolvenzbekanntmachungen.de/ap/faq.jsf
+insol_faq,20261120000000,clause_found=True clause_sig=dc80eeb0 chars=11722,,,,corpus 20 Nov 2026

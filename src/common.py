@@ -65,12 +65,10 @@ def text_of(raw):
     return re.sub(r"\s+", " ", html.unescape(t)).strip()
 
 
-def clause(t, pattern, width=420):
-    """Normalised set of the sentences around each keyword hit that contain a keyword."""
-    sents = set()
-    for m in re.finditer(pattern, t):
-        window = t[max(0, m.start() - 200):m.start() + width]
-        for s in re.split(r"(?<=[.;])\s", window):
-            if re.search(pattern, s):
-                sents.add(re.sub(r"\W+", " ", s).strip().lower())
-    return " | ".join(sorted(sents))
+def sentences(t):
+    return [s for s in re.split(r"(?<=[.;:!?])\s+", t) if s]
+
+
+def clause(t, pattern):
+    """Normalised set of the whole sentences that contain a keyword."""
+    return " | ".join(sorted({re.sub(r"\W+", " ", s).strip().lower() for s in sentences(t) if re.search(pattern, s)}))

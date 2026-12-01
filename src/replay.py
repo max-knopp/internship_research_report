@@ -4,7 +4,8 @@ Goes through the versions of each watch-list document in date order and fires a 
 evaluated state changes:
   robots.txt  whether the venture's route is admitted for all crawlers (RFC 9309 longest match), and whether
               a comment carries a notice on text and data mining or automated access;
-  terms       the sentences that contain the document's keywords (src/config.py).
+  terms       the whole sentences that contain the document's keywords on automated access, storage and
+              reuse (src/config.py). A capture in another language than the series is logged but not evaluated.
 Any other change of the normalised document is logged as an edit. Whether a trigger changes a code is
 decided by the assessor, not by this script.
 
@@ -74,6 +75,10 @@ def main():
                 desc = f"route={'/'.join(route)} tdm_notice={tdm} access_notice={acc} groups={len(groups)}"
             else:
                 norm = text_of(raw)
+                if doc.get("language") and not re.search(doc["language"], norm):
+                    # the archive served a version in another language: logged, not evaluated or compared
+                    rows.append([series, ts, "other language (not evaluated)", "", "", "", source])
+                    continue
                 cl = clause(norm, doc["keywords"])
                 state = (hashlib.md5(cl.encode()).hexdigest()[:8], bool(cl))
                 desc = f"clause_found={bool(cl)} clause_sig={state[0]} chars={len(norm)}"

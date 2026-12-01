@@ -16,10 +16,10 @@ src/
   common.py            robots.txt evaluation (RFC 9309) and clause extraction
   fetch.py             downloads the archived versions
   replay.py            runs the replay and writes the log
-  check_reuse_keywords.py   robustness check with keywords on storage and reuse
+  review_edits.py      lists what changed in every edit, for the manual review of the triggers
 results/
   replay_log.csv       replay log as used in the report
-  reuse_keyword_check.txt   output of the robustness check
+  edit_review.txt      one line per edit from review_edits.py --summary (the full listing quotes the documents)
 ```
 
 ## Method
@@ -27,9 +27,11 @@ results/
 The watch list of each case contains the robots.txt file of the host the venture reads and the provider's terms. For each document, `fetch.py` takes the first successful capture of each month from January 2021 to 20 November 2026, and of each quarter for the terms of Google, Kleinanzeigen and the Rheinische Post, which the archive captures several times a month. `replay.py` then goes through the versions of each document in date order.
 
 - For a robots.txt file, it determines whether the file admits the venture's route for all crawlers under the longest-match rule of the Robots Exclusion Protocol, and whether a comment contains a notice on text and data mining or automated access.
-- For terms, it extracts the sentences that contain the document's keywords (`src/config.py`) and compares them with those of the preceding version.
+- For terms, it extracts the whole sentences that contain the document's keywords (`src/config.py`) and compares them with those of the preceding version. The keywords cover the three kinds of clause whose change triggers a new assessment: automated access (including the circumvention of protective measures), storage and reuse.
 
 A trigger fires when one of these results changes, including when a sentence is reworded without a change in meaning. Any other change is logged as an edit. Whether a trigger changes a code of the screening was decided by the author when coding the affected questions again and is reported in the report, not in the log.
+
+To check that the triggers miss no relevant change, `review_edits.py` lists for every edit the lines of a robots.txt file or the sentences of the terms that were removed or added, and marks edits that changed only the menus and links around the terms. Each edit without a trigger was read in the full listing, which quotes the documents and is therefore not included here. None changed a clause on automated access, storage or reuse or a robots.txt rule for the venture's route.
 
 ## Reproducing the replay
 
@@ -38,7 +40,7 @@ Python 3.9 or later, standard library only.
 ```bash
 python src/fetch.py        # downloads the 389 captures listed in data/captures.csv to data/wayback/
 python src/replay.py       # writes results/replay_log.csv
-python src/check_reuse_keywords.py
+python src/review_edits.py --summary > results/edit_review.txt   # without --summary: the changed text
 ```
 
 `fetch.py --discover` repeats the sampling against the current archive index instead of using the pinned captures. The result can differ if the archive has changed since November 2026.
@@ -49,6 +51,7 @@ For nine documents, the last version of the series is the copy retrieved directl
 
 ```bash
 python src/replay.py --final path/to/copies
+python src/review_edits.py --final path/to/copies --summary > results/edit_review.txt
 ```
 
-Without them, the replay covers 382 of the 391 versions, 146 of the 154 edits and 6 of the 7 triggers. The missing trigger is the amended interface clause of the Arbeitsagentur, which its terms date to 10 November 2026 and which no archived capture shows.
+Without them, the replay covers 382 of the 391 versions, 148 of the 153 edits and 9 of the 10 triggers. The missing trigger is the amended interface clause of the Arbeitsagentur, which its terms date to 10 November 2026 and which no archived capture shows.
